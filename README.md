@@ -1,0 +1,2 @@
+# googlebot
+1
